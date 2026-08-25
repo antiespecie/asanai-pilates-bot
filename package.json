@@ -1,0 +1,10 @@
+{
+  "name": "asanai-pilates-bot",
+  "version": "1.0.0",
+  "description": "Asanai Pilates - AI Pilates Coach Telegram Bot",
+  "main": "api/webhook.js",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
